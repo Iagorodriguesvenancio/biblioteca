@@ -1,3 +1,12 @@
-:root  {
-    
+:root {
+    /*cores*/
+    --principal: #F3EEE6;
+    --segundaria: #3A1E3F;
+    --destaque:#FF6420;
+    --destaque-apertado:#de561b;
+
+    /*bordas*/
+    --borda-radios-grande: 10px;
+    --borda-radios-pequena: 5px;
+    --tamanho: 1px;
 }

@@ -1,0 +1,28 @@
+@keyframes hoverButton {
+    0%,1000%{
+         border-radius: var(--borda-radios-grande);
+    }
+
+    50%{
+        border-radius: var(--borda-radios-pequena);
+    }
+}
+
+button{
+    width: 50%;
+    height: 5dvh;
+    color: whitesmoke;
+    font-size: 1.1em;
+    border-radius: var(--borda-radios-grande);
+    background-color: var(--destaque);
+    border: var(--tamanho) solid black;
+}
+
+button:hover{
+    cursor: pointer;
+    animation: hoverButton 1s infinite;
+}
+
+button:active{
+    background-color: var(--destaque-apertado);
+}

@@ -1,0 +1,8 @@
+.link{
+    color: var(--destaque);
+    font-size: 1.1em;
+}
+
+.link:hover{
+    color: var(--destaque-apertado);
+}

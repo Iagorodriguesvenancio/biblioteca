@@ -1,10 +1,12 @@
 import { createBrowserRouter, RouterProvider, Navigate } from "react-router-dom";
-import Home from "./assets/pages/index"
-import Cadastro from "./assets/pages/Login"
+import Home from "./pages/Home/Home"
+import Login from "./pages/login/Login"
+import Cadastro from "./pages/Cadastro/Cadastro";
 
 const router = createBrowserRouter([
   { path: "/", element: <Home /> },
-  { path: "/cadastro", element: <Cadastro />}
+  {path: "/login", element:<Login /> },
+  {path:"/cadastro", element:<Cadastro/>}
 ]);
 
 
