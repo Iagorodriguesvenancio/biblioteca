@@ -16,8 +16,9 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node src/server.js",
-    "dev": "nodemon src/server.js"
+    "dev": "tsx watch backend/app.ts",
+    "build": "tsc",
+    "start": "node dist/server.js"
   },
   "repository": {
     "type": "git",
@@ -28,5 +29,18 @@
   "bugs": {
     "url": "https://github.com/Iagorodriguesvenancio/biblioteca/issues"
   },
-  "homepage": "https://github.com/Iagorodriguesvenancio/biblioteca#readme"
+  "homepage": "https://github.com/Iagorodriguesvenancio/biblioteca#readme",
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/cookie-parser": "^1.4.10",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^26.6.12",
+    "@types/nodemailer": "^8.0.2",
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  }
 }
