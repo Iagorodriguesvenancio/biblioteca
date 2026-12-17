@@ -10,3 +10,17 @@
     --borda-radios-pequena: 5px;
     --tamanho: 1px;
 }
+
+@keyframes sair {
+  to { opacity: 0; transform: translateX(var(--sai, 0)); }
+}
+@keyframes entrar {
+  from { opacity: 0; transform: translateX(var(--entra, 0)); }
+}
+
+::view-transition-old(root) {
+  animation: 300ms ease both sair;
+}
+::view-transition-new(root) {
+  animation: 300ms ease both entrar;
+}

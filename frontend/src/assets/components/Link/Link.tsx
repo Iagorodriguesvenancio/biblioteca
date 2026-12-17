@@ -10,5 +10,5 @@ type LinkProps ={
 }
 
 export default function A({rota,texto,className}:LinkProps){
-    return  <Link to={rota} className={`link ${className ?? ""}`}>{texto}</Link>
+    return  <Link to={rota} className={`link ${className ?? ""}`} viewTransition>{texto}</Link>
 }
