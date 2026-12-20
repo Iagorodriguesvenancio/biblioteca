@@ -4,7 +4,8 @@ import cors from "cors"
 const app = express();
 
 app.use(cors({
-    origin: "*", // Permite qualquer origem
+    origin: "http://localhost:5173", // Permite qualquer origem
+    credentials:true,
     methods: ["GET", "POST", "DELETE", "PUT"], // Métodos permitidos
     allowedHeaders: ["Content-Type"], // Cabeçalhos permitidos
 }));
