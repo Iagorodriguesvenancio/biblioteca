@@ -9,10 +9,13 @@ app.use(cors({
     allowedHeaders: ["Content-Type"], // Cabeçalhos permitidos
 }));
 
+import createUser from "./router/user/User.create"
+
 app.get("/",(req:Request,res:Response)=>{
     res.send("hell word");
 });
 
+app.use("/create/user",createUser)
 
 app.listen(3000, ()=>{
     console.log("http://localhost:3000");
