@@ -12,8 +12,12 @@ type Dados = {
 
 type CreateUserCallback = (
   error: mysql.QueryError | null,
-  insertId: number | null,
-  dados?:Dados[]
+  insertId: number | null
+) => void;
+
+type LoginCallback = (
+  error: mysql.QueryError | null,
+  usuarios: (Dados & mysql.RowDataPacket)[] | null
 ) => void;
 
 export default class User {
@@ -42,5 +46,19 @@ export default class User {
         callback(null, resposta.insertId);
       }
     );
+  }
+
+  static login(callback: LoginCallback,dados: Dados){
+     const connection = User.connect();
+
+     connection.query<mysql.RowDataPacket[]>(
+      "SELECT * FROM `usuario` WHERE email = ?",
+      [dados.email],
+      (error,resultado) =>{
+        connection.end()
+
+        callback(error,resultado)
+      }
+     )
   }
 }

@@ -11,12 +11,14 @@ app.use(cors({
 }));
 
 import createUser from "./router/user/User.create"
+import login from "./router/user/User.login"
 
 app.get("/",(req:Request,res:Response)=>{
     res.send("hell word");
 });
 
 app.use("/create/user",createUser)
+app.use("/login",login)
 
 app.listen(3000, ()=>{
     console.log("http://localhost:3000");
