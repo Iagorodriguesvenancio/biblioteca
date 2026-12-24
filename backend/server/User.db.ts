@@ -61,4 +61,16 @@ export default class User {
       }
      )
   }
+
+  static getUser(callback:LoginCallback,dados:Dados){
+    const connection = User.connect();
+
+    connection.query<mysql.RowDataPacket[]>(
+      "SELECT username,email,password,icon FROM `usuario`",
+      [dados.id_usuario],
+      (error,resultado) => {
+        callback(error,resultado)
+      }
+    )
+  }
 }

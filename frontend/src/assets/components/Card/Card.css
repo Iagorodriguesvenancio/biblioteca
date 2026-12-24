@@ -1,6 +1,7 @@
-.cards{
-    width: 15%;
-    padding: 1%;
+.cards {
+    min-width: 0;        /* impede que textos longos alarguem o card */
+    box-sizing: border-box;
+    padding: 10px;
     background-color: var(--destaque);
     border-radius: var(--borda-radios-grande);
     display: flex;
@@ -9,7 +10,9 @@
     box-shadow: 5px 5px 5px rgb(50, 50, 50);
 }
 
-.cards > img{
+.cards > img {
     width: 100%;
+    aspect-ratio: 2 / 3; /* proporção típica de capa de livro */
+    object-fit: cover;   /* preenche o espaço sem distorcer */
     border-radius: var(--borda-radios-pequena);
 }

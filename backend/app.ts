@@ -12,6 +12,7 @@ app.use(cors({
 
 import createUser from "./router/user/User.create"
 import login from "./router/user/User.login"
+import getUser from "./router/user/User.getUser"
 
 import getLivros from "./router/livro/Livro.getLivros"
 
@@ -21,6 +22,7 @@ app.get("/",(req:Request,res:Response)=>{
 
 app.use("/create/user",createUser)
 app.use("/login",login)
+app.use("/get/user",getUser)
 
 app.use("/get/livros", getLivros)
 
