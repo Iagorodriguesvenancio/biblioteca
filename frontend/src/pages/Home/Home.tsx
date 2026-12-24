@@ -13,7 +13,7 @@ type Livro = {
     genero: string,
     autor: string,
     editora: string,
-    img?: string
+    capa?: string
 }
 
 export default function Home() {
@@ -43,7 +43,7 @@ export default function Home() {
                     titulo={livro.titulo}
                     autor={livro.autor}
                     editora={livro.editora}
-                    img={livro.img ?? unlogin}
+                    img={livro.capa ?? unlogin}
                 />
             ))}
         </div>

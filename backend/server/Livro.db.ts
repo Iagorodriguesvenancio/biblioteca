@@ -9,6 +9,7 @@ type Dados = {
   genero?: string;
   autor?: string;
   editora?: string;
+  capas?: Buffer;
 };
 
 type getLivrosCallback = (
@@ -32,10 +33,11 @@ export default class Livro{
         const connection = Livro.connect()
 
         connection.query<mysql.RowDataPacket[]>(
-            "SELECT livro.isbn,livro.titulo,genero.nome as genero,autor.nome AS autor,editora.nome AS editora FROM livro  JOIN genero on livro.genero = genero.id_genero JOIN autor on livro.autor = autor.id_autor JOIN editora on livro.editora = editora.id_editora",
+            "SELECT livro.isbn,livro.titulo,livro.icon,genero.nome as genero,autor.nome AS autor,editora.nome AS editora FROM livro  JOIN genero on livro.genero = genero.id_genero JOIN autor on livro.autor = autor.id_autor JOIN editora on livro.editora = editora.id_editora",
             (error,resultado)=>{
                 callback(error,resultado)
             }
         )
     }
+
 }

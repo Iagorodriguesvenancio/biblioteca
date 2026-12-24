@@ -1,0 +1,15 @@
+.cards{
+    width: 15%;
+    padding: 1%;
+    background-color: var(--destaque);
+    border-radius: var(--borda-radios-grande);
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    box-shadow: 5px 5px 5px rgb(50, 50, 50);
+}
+
+.cards > img{
+    width: 100%;
+    border-radius: var(--borda-radios-pequena);
+}
